@@ -1,0 +1,34 @@
+{
+  "name": "bth012-a1-part-a",
+  "version": "1.0.0",
+  "description": "Command line shopping cart for BTH012 Assignment 1, Part B",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "vitest",
+    "tests": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nyix999/bth012-shopping-cart.git"
+  },
+  "keywords": [
+    "bth012"
+  ],
+  "author": "Per-Olof Bengtsson",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nyix999/bth012-shopping-cart/issues"
+  },
+  "homepage": "https://github.com/nyix999/bth012-shopping-cart#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitest/eslint-plugin": "^1.6.26",
+    "eslint": "^10.8.0",
+    "eslint-plugin-n": "^18.2.2",
+    "eslint-plugin-promise": "^7.3.0",
+    "globals": "^17.9.0",
+    "vitest": "^4.1.10"
+  }
+}
